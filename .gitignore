@@ -5,6 +5,8 @@ CLAUDE.md
 node_modules/
 client/node_modules
 sever/node_modules
+client/.env
+sever/.env
 .next/
 dist/
 .env
