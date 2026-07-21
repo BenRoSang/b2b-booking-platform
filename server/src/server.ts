@@ -1,19 +1,6 @@
-import express, {type Response ,type Request,type Application} from "express";
-import cors from "cors";
-import dotenv from "dotenv";
+import app from "./app.js";
+import { env } from "./config/env.js";
 
-dotenv.config();
-
-const app: Application = express();
-const PORT = process.env.PORT || 3000;
-
-app.use(cors());
-app.use(express.json());
-
-app.get("/api/health", (req: Request, res: Response) => {
-  res.send("Hello World!");
-});
-
-app.listen(PORT, () => {
-  console.log(`Server is running on port ${PORT}`);
+app.listen(env.port, () => {
+  console.log(`Server is running on port ${env.port}`);
 });
